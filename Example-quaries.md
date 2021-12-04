@@ -13,6 +13,9 @@ Regular Expressions We can also use regular expressions. Go back to the console 
 node_cpu_seconds_total{mode=~".*irq"}
 
 All regular expressions in Prometheus use the re2 syntax.
+Details are in bellow link:
+
+https://github.com/google/re2/wiki/Syntax
 
 Data Types Instant vector A set of time series containing a single sample for each time series, all sharing the same timestamp scrape_duration_seconds{instance="localhost:9100"}
 
